@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard ERP Fácil</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html">
+            <img src="../assets/logo.svg" alt="Logo do ERP">
+            <span>ERP Fácil</span>
+        </a>
+
+        <div class="usuario">
+            <span>Olá, usuário</span>
+            <a href="../index.html">Sair</a>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a class="ativo" href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+
+                <!-- MÓDULOS EXTRAS: retire o comentário quando criar as páginas.
+                <a href="vendas.html">Vendas</a>
+                <a href="fornecedores.html">Fornecedores</a>
+                <a href="configuracoes.html">Configurações</a>
+                -->
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+            <div class="titulo-pagina">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Resumo geral do negócio.</p>
+                </div>
+                <span class="data">Novembro de 2026</span>
+            </div>
+
+            <section class="grade-cards">
+                <article class="card indicador azul">
+                    <span>Clientes</span>
+                    <strong>128</strong>
+                    <small>12 novos neste mês</small>
+                </article>
+
+                <article class="card indicador verde">
+                    <span>Receitas</span>
+                    <strong>R$ 18.450</strong>
+                    <small>Valor recebido no mês</small>
+                </article>
+
+                <article class="card indicador laranja">
+                    <span>Produtos</span>
+                    <strong>76</strong>
+                    <small>8 com estoque baixo</small>
+                </article>
+
+                <article class="card indicador vermelho">
+                    <span>Despesas</span>
+                    <strong>R$ 7.820</strong>
+                    <small>Valor pago no mês</small>
+                </article>
+
+                <!-- NOVO CARD: copie um article e altere título, valor e classe de cor. -->
+            </section>
+
+            <section class="grade-dashboard">
+                <article class="card painel">
+                    <h2>Vendas dos últimos meses</h2>
+
+                    <div class="grafico-barras" aria-label="Gráfico ilustrativo de vendas">
+                        <div class="barra-item"><div class="barra" style="height: 45%"></div><span>Jul</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 65%"></div><span>Ago</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 55%"></div><span>Set</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 80%"></div><span>Out</span></div>
+                        <div class="barra-item"><div class="barra" style="height: 92%"></div><span>Nov</span></div>
+                    </div>
+                </article>
+
+                <article class="card painel">
+                    <h2>Avisos do sistema</h2>
+                    <ul class="lista-avisos">
+                        <li><span class="ponto vermelho-bg"></span>8 produtos com estoque baixo</li>
+                        <li><span class="ponto laranja-bg"></span>3 contas vencem hoje</li>
+                        <li><span class="ponto verde-bg"></span>Backup realizado com sucesso</li>
+                    </ul>
+
+                    <!-- OPÇÃO EXTRA: adicione novos itens <li> para criar mais avisos. -->
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

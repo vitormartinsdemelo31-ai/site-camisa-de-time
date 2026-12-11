@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes ERP Fácil</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html"><img src="../assets/logo.svg" alt="Logo do ERP"><span>ERP Fácil</span></a>
+        <div class="usuario"><span>Olá, usuário</span><a href="../index.html">Sair</a></div>
+    </header>
+
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a class="ativo" href="clientes.html">Clientes</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+            <div class="titulo-pagina">
+                <div><h1>Clientes</h1><p>Cadastro e consulta de clientes.</p></div>
+            </div>
+
+            <section class="card formulario-card">
+                <h2>Novo cliente</h2>
+
+                <form class="formulario-grade">
+                    <div class="campo campo-duplo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite o nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="documento">CPF ou CNPJ</label>
+                        <input type="text" id="documento" name="documento" placeholder="Digite o documento">
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    </div>
+
+                    <div class="campo campo-duplo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="cliente@email.com">
+                    </div>
+
+                    <!-- CAMPO EXTRA: retire o comentário para incluir endereço.
+                    <div class="campo campo-duplo">
+                        <label for="endereco">Endereço</label>
+                        <input type="text" id="endereco" name="endereco" placeholder="Rua, número e bairro">
+                    </div>
+                    -->
+
+                    <div class="acoes-formulario campo-duplo">
+                        <button class="botao botao-principal" type="submit">Salvar cliente</button>
+                        <button class="botao botao-secundario" type="reset">Limpar</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="card tabela-card">
+                <div class="cabecalho-secao">
+                    <h2>Clientes cadastrados</h2>
+                    <input class="pesquisa" type="search" placeholder="Pesquisar cliente">
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead><tr><th>Nome</th><th>Telefone</th><th>E-mail</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Ana Souza</td><td>(15) 99999-1111</td><td>ana@email.com</td><td><span class="status ativo-status">Ativo</span></td></tr>
+                            <tr><td>Carlos Lima</td><td>(15) 99999-2222</td><td>carlos@email.com</td><td><span class="status ativo-status">Ativo</span></td></tr>
+                            <tr><td>Loja Central</td><td>(15) 3333-4444</td><td>contato@loja.com</td><td><span class="status inativo-status">Inativo</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

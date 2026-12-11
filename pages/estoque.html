@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque ERP Fácil</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html"><img src="../assets/Logo GV Sports.png" alt="Logo do ERP"><span>GV SPORTS</span></a>
+        <div class="usuario"><span>Olá, usuário</span><a href="../index.html">Sair</a></div>
+    </header>
+
+
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="produtos.html">Produtos</a>
+                <a class="ativo" href="estoque.html">Estoque</a>
+                <a href="financeiro.html">Financeiro</a>
+            </nav>
+        </aside>
+
+
+        <main class="conteudo">
+            <div class="titulo-pagina"><div><h1>Estoque</h1><p>Controle de produtos e quantidades.</p></div></div>
+
+
+            <section class="grade-cards grade-tres">
+                <article class="card indicador azul"><span>Total de produtos</span><strong>76</strong><small>Itens cadastrados</small></article>
+                <article class="card indicador laranja"><span>Estoque baixo</span><strong>8</strong><small>Precisam de reposição</small></article>
+                <article class="card indicador verde"><span>Valor em estoque</span><strong>R$ 24.680</strong><small>Valor estimado</small></article>
+            </section>
+
+
+            <section class="card tabela-card">
+                <div class="cabecalho-secao">
+                    <h2>Produtos</h2>
+                    <div class="acoes-linha">
+                        <input class="pesquisa" type="search" placeholder="Pesquisar produto">
+                        <button class="botao botao-principal" type="button">Novo produto</button>
+                    </div>
+                </div>
+
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead><tr><th>Código</th><th>Produto</th><th>Categoria</th><th>Quantidade</th><th>Preço</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>001</td><td>Camisa Borussia Dortmund Mundial 2025</td><td>Bundesliga</td><td>35</td><td>R$ 119,00</td><td><span class="status ativo-status">Normal</span></td></tr>
+                            <tr><td>002</td><td>Camisa Milan Reserva 25/26</td><td>Serie A</td><td>4</td><td>R$ 145,00</td><td><span class="status baixo-status">Baixo</span></td></tr>
+                            <tr><td>003</td><td>Camisa Arsenal Titular 25/26</td><td>Premier League</td><td>18</td><td>R$ 145,00</td><td><span class="status ativo-status">Normal</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+                <!-- COLUNA EXTRA: adicione <th>Fornecedor</th> e um novo <td> em cada linha. -->
+            </section>
+        </main>
+    </div>
+</body>
+
+
+</html>

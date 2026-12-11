@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Espaço para imagem do produto</title>
+  <desc id="descricao">Imagem provisória que pode ser substituída pelos alunos.</desc>
+  <rect width="600" height="400" fill="#e8f0f5"/>
+  <rect x="205" y="95" width="190" height="145" rx="12" fill="none" stroke="#1976d2" stroke-width="12"/>
+  <circle cx="260" cy="145" r="22" fill="#65d5ff"/>
+  <path d="M220 220l62-60 45 42 28-25 30 43z" fill="#1976d2"/>
+  <text x="300" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#123b5d">INSIRA A IMAGEM</text>
+  <text x="300" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#607d8b">assets/nome-da-imagem.jpg</text>
+</svg>
